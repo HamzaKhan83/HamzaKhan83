@@ -1,4 +1,3 @@
-
 # Hey, I'm Hamza 👋
 
 ### Software Engineering Student | Aspiring Software Developer
@@ -30,13 +29,13 @@ Currently exploring **Backend Development, Full-Stack Engineering, and Artificia
 **Programming Languages**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,js,html,css" />
+  <img src="https://skillicons.dev/icons?i=java,python,js" />
 </p>
 
 **Frontend Development**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,html,css,js,materialui" />
+  <img src="https://skillicons.dev/icons?i=react,html,css,materialui" />
 </p>
 
 **Backend Development & Databases**
@@ -79,7 +78,38 @@ Currently exploring **Backend Development, Full-Stack Engineering, and Artificia
 
 ---
 
-### 📈 GitHub Activity
+### 🚀 Featured Projects
+
+**📦 StockPilot — Inventory & Order Management System**
+
+A full-stack inventory management application focused on managing products, orders, and inventory operations.
+
+**Tech Stack:** React, FastAPI, SQLAlchemy, PostgreSQL
+
+*Currently under development.*
+
+**⚖️ Dustoor AI — Legal Research & Citation Verification**
+
+An AI-powered legal research system focused on multi-turn Retrieval-Augmented Generation (RAG), Pakistani law, and legal citation verification.
+
+**Tech Stack:** Python, RAG, PostgreSQL, AI
+
+*Currently under development.*
+
+*More projects coming as I continue learning and building.*
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HamzaKhan83&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HamzaKhan83&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=HamzaKhan83&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+</p>
 
 <p align="center">
   <a href="https://github.com/HamzaKhan83">
@@ -95,6 +125,19 @@ Currently exploring **Backend Development, Full-Stack Engineering, and Artificia
 
 ---
 
+### 🌱 Currently Learning
+
+- React and Material UI
+- Full-Stack Development with MERN
+- Backend Development with Python and FastAPI
+- Database Design and PostgreSQL
+- REST API Development and Authentication
+- Software Architecture and System Design
+
+**Next on my roadmap:** Building production-style full-stack applications and exploring AI integration.
+
+---
+
 ### ⚡ Beyond the Keyboard
 
 - ⚽ Occasionally hitting the football field for a game.
@@ -103,6 +146,24 @@ Currently exploring **Backend Development, Full-Stack Engineering, and Artificia
 - 🎮 Gaming enthusiast, especially PlayStation.
 - 🍥 Anime, manga, and manhwa lover.
 - 📚 Always curious about learning something new.
+
+---
+
+### 📬 Connect With Me
+
+<p align="left">
+  <a href="mailto:hamzaamirkhan221@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="mailto:hamzakhaan2@icloud.com">
+    <img src="https://img.shields.io/badge/iCloud_Mail-3693F3?style=for-the-badge&logo=icloud&logoColor=white" alt="iCloud Mail"/>
+  </a>
+</p>
+
+- **Primary:** [hamzaamirkhan221@gmail.com](mailto:hamzaamirkhan221@gmail.com)
+- **Secondary:** [hamzakhaan2@icloud.com](mailto:hamzakhaan2@icloud.com)
+
+I'm always open to connecting, discussing software development, collaborating on projects, and exploring new opportunities.
 
 ---
 
